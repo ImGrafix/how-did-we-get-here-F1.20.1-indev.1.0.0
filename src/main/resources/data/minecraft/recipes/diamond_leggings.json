@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MMM",
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": {
+   "item": "ancient:diamond_ingot"
+  }
+ },
+ "result": {
+  "item": "minecraft:diamond_leggings"
+ }
+}

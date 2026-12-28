@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"ancient","version":"1.0.0","name":"Ancient Trials","environment":"*",
+"entrypoints":{"main":["com.ancient.AncientMod"],"client":["com.ancient.client.AncientClient"]},
+"mixins":["ancient.mixins.json"],
+"depends":{"fabricloader":">=0.15.0","minecraft":"1.20.1","java":">=17","fabric-api":"*"}}

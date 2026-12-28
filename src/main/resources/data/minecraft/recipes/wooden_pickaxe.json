@@ -1,0 +1,30 @@
+{
+ "fabric:load_conditions": [
+  {
+   "condition": "fabric:not",
+   "value": {
+    "condition": "fabric:all_mods_loaded",
+    "values": [
+     "minecraft"
+    ]
+   }
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "MMM",
+  " S ",
+  " S "
+ ],
+ "key": {
+  "M": {
+   "tag": "minecraft:planks"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "minecraft:wooden_pickaxe"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/orientable",
+ "textures": {
+  "top": "ancient:block/totem_side",
+  "side": "ancient:block/totem_side",
+  "front": "ancient:block/totem_front"
+ }
+}

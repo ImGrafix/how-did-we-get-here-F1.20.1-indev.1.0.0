@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "ancient:block/totem_head",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "ancient:block/totem_head",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "ancient:block/totem_head",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "ancient:block/totem_head",
+   "y": 270
+  }
+ }
+}
